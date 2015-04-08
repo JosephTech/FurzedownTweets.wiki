@@ -1,6 +1,7 @@
 ## Raspberry Pi Configuration Required to Run Furzedown Tweets TwitterBot
 
 ### Set up SFTP on Pi:
+This is the easiest way to get files on/off the Pi from a PC
 http://www.techrapid.co.uk/raspberry-pi/setup-ftp-server-raspberry-pi-vsftpd/
 
     sudo apt-get update
