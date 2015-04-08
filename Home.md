@@ -7,6 +7,8 @@ http://www.techrapid.co.uk/raspberry-pi/setup-ftp-server-raspberry-pi-vsftpd/
     sudo apt-get update
     sudo apt-get install vsftpd
 
+Then use FileZilla etc - note that vsftpd uses SFTP
+
 ### Tweepy
 https://github.com/tweepy/tweepy
 
