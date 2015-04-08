@@ -19,5 +19,5 @@ https://github.com/tweepy/tweepy
 ### Cron Jobs
 
     sudo crontab -e
-    */15 * * * * sudo nano python /home/pi/jules/retweet/furzedown/retweet.py
-    00 00 * * * sudo nano python /home/pi/jules/retweet/furzedown/friend-followers.py
+    */15 * * * * sudo python /home/pi/jules/retweet/furzedown/retweet.py
+    00 00 * * * sudo python /home/pi/jules/retweet/furzedown/friend-followers.py
